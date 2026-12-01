@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Jan Ali 4 – Marketer, Designer, Editor & Developer</title><style>
+:root{--bg:#faf6ec;--fg:#1b150b;--mut:#6b5f48;--card:#fff;--line:#e6dcc3;--acc:#b8860b;--on:#fff;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14110c;--fg:#f3e6c8;--mut:#a89c82;--card:#1d1812;--line:#2e271b;--acc:#e8c778;--on:#241a08}}
+:root[data-theme="dark"]{--bg:#14110c;--fg:#f3e6c8;--mut:#a89c82;--card:#1d1812;--line:#2e271b;--acc:#e8c778;--on:#241a08}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}nav b{font-size:20px;letter-spacing:-.03em}nav a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:15px}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center;padding:10px 0 64px}
+h1{font-size:clamp(38px,6vw,72px);line-height:1;letter-spacing:-.04em;margin:0 0 18px}h1 em{font-style:normal;color:var(--acc)}
+.lead{color:var(--mut);font-size:18px;max-width:46ch;margin:0 0 26px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;background:var(--acc);color:var(--on);text-decoration:none;font-weight:700;margin:0 10px 10px 0;border:0;font-size:15px;cursor:pointer}.btn.o{background:none;color:var(--fg);box-shadow:inset 0 0 0 1.5px var(--line)}
+.stage{position:relative;height:min(72vh,600px);min-height:420px;border-radius:32px;overflow:hidden;background:radial-gradient(120% 90% at 50% 25%,#5a4527,#1a1510 72%);touch-action:pan-y;cursor:grab}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.bar{position:absolute;left:12px;right:12px;bottom:12px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.bar button{border:0;border-radius:999px;padding:8px 14px;font:600 13px system-ui;background:#e8c778;color:#241a08;cursor:pointer}
+section{padding:52px 0}h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.03em;line-height:1.05;margin:0 0 26px}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.c{background:var(--card);border-radius:22px;box-shadow:inset 0 0 0 1px var(--line);overflow:hidden}.c.s{padding:24px}.c h3{margin:0 0 6px;font-size:20px}.c p{margin:0;color:var(--mut);font-size:15px}
+.i{font-size:28px;margin-bottom:10px}.art{height:170px;display:grid;place-items:center;font-size:44px}.c .t{padding:16px 20px 20px}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}.ab p{font-size:18px;color:var(--mut)}.ab b{color:var(--fg)}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.st div{padding:20px;border-radius:20px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);text-align:center}.st b{display:block;font-size:30px;color:var(--acc)}
+.cta{background:#1a1510;color:#f3e6c8;border-radius:32px;padding:clamp(28px,6vw,60px);margin:20px 0 40px}.cta h2{margin-bottom:12px}.cta p{color:#c9bb9b;margin:0 0 22px}.cta .btn{background:#e8c778;color:#241a08}.cta .btn.o{background:none;color:#f3e6c8;box-shadow:inset 0 0 0 1.5px #5a4a2e}
+footer{color:var(--mut);font-size:14px;padding:0 0 28px;text-align:center}
+@media(max-width:860px){.hero,.ab{grid-template-columns:1fr}.g{grid-template-columns:1fr 1fr}nav a:not(:last-child){display:none}}
+@media(max-width:560px){.g,.st{grid-template-columns:1fr}}
+</style></head><body><div class="w"><nav><b>Jan Ali 4</b><span><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></span></nav>
+<div class="hero"><div><h1>I make brands <em>get noticed</em> and ads that sell.</h1><p class="lead">Digital marketer, graphic designer, video editor and web developer. I also create AI videos and UGC ads, all under one roof.</p><a class="btn" href="#work">See my work</a><a class="btn o" href="#contact">Hire me</a></div>
+<div class="stage" id="stage"><canvas id="c"></canvas><div class="bar"><button id="r">Auto-rotate: on</button><button id="s">Shirt colour</button></div></div></div>
+<section id="services"><h2>What I do</h2><div class="g"><div class="c s"><div class="i">🎯</div><h3>Digital Marketing</h3><p>Strategy, campaigns and performance ads that bring in real customers.</p></div><div class="c s"><div class="i">🎨</div><h3>Graphic Design</h3><p>Logos, brand identity, social posts and print-ready creatives.</p></div><div class="c s"><div class="i">🎬</div><h3>Video Editing</h3><p>Reels, YouTube and ad edits with clean cuts, captions and sound.</p></div><div class="c s"><div class="i">🤖</div><h3>AI Video</h3><p>Short AI-generated videos and visuals for brands and creators.</p></div><div class="c s"><div class="i">📱</div><h3>UGC Ads</h3><p>Authentic creator-style ad videos built to stop the scroll.</p></div><div class="c s"><div class="i">💻</div><h3>Web Development</h3><p>Fast, good-looking websites and portfolio pages that convert.</p></div></div></section>
+<section id="work"><h2>Selected work</h2><div class="g"><div class="c"><div class="art" style="background:linear-gradient(135deg,#e8c778,#b8860b)">🏷️</div><div class="t"><h3>Brand Identity</h3><p>Logo and brand kit for a new business</p></div></div><div class="c"><div class="art" style="background:linear-gradient(135deg,#3b2a14,#8a6a2b)">📣</div><div class="t"><h3>Social Media Ads</h3><p>Ad creatives that lifted click-through</p></div></div><div class="c"><div class="art" style="background:linear-gradient(135deg,#1f2a44,#4a5fa8)">🤖</div><div class="t"><h3>AI Video</h3><p>AI-made product teaser reel</p></div></div><div class="c"><div class="art" style="background:linear-gradient(135deg,#6b1f2a,#c0504d)">📱</div><div class="t"><h3>UGC Ad</h3><p>Creator-style video ad for a product launch</p></div></div><div class="c"><div class="art" style="background:linear-gradient(135deg,#1f4a3a,#3f9a76)">💻</div><div class="t"><h3>Website</h3><p>Clean business website, mobile first</p></div></div><div class="c"><div class="art" style="background:linear-gradient(135deg,#4a2a5a,#9a5fb8)">🎬</div><div class="t"><h3>Video Editing</h3><p>Fast-paced reel with captions and sound</p></div></div></div></section>
+<section id="about"><div class="ab"><div><h2>Hi, I’m Jan Ali 4, your one-stop creative.</h2><p>From the <b>logo</b> to the <b>landing page</b> to the <b>ad that runs on it</b>, I handle design, video, marketing and code myself. That means faster delivery, one point of contact and a brand that looks consistent everywhere.</p></div>
+<div class="st"><div><b>6+</b>Services</div><div><b>Fast</b>Delivery</div><div><b>1:1</b>Direct contact</div></div></div></section>
+<section id="contact"><div class="cta"><h2>Let’s build something people remember.</h2><p>Tell me about your project. I usually reply within a day.</p><a class="btn" href="https://wa.me/923169660617" target="_blank" rel="noopener">WhatsApp me</a><a class="btn o" href="mailto:janaligoat@gmail.com">janaligoat@gmail.com</a></div></section>
+<footer>© 2026 Jan Ali 4 · WhatsApp 0316 9660617</footer></div><script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script>const cv=document.getElementById('c');let R;
+try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){document.getElementById('stage').insertAdjacentHTML('beforeend','<p style="color:#fff;padding:40px">3D needs WebGL.</p>');throw e}
+R.setPixelRatio(Math.min(devicePixelRatio,2));
+const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(32,1,.1,50);
+S.add(new THREE.HemisphereLight(0xffffff,0x6a5a40,.9));
+const k=new THREE.DirectionalLight(0xffffff,.9);k.position.set(2,4,5);S.add(k);
+const rim=new THREE.DirectionalLight(0xffd88a,.7);rim.position.set(-3,2,-3);S.add(rim);
+const M=(c,r)=>new THREE.MeshStandardMaterial({color:c,roughness:r||.7});
+const skin=M(0xd9a27e,.55),shirt=M(0x0c0c0e,.8),pants=M(0x101012,.85),hairM=M(0x0a0a0a,.5),white=M(0xf4f4f4,.5),steel=new THREE.MeshStandardMaterial({color:0xc8ccd2,metalness:.8,roughness:.25});
+const A=new THREE.Group();S.add(A);
+const add=(g,m,x,y,z,f)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);if(f)f(o);A.add(o);return o};
+const V=THREE.Vector3;
+function limb(a,b,r1,r2,m){a=new V(...a);b=new V(...b);const d=b.clone().sub(a),g=new THREE.CylinderGeometry(r2,r1,d.length(),20);const o=new THREE.Mesh(g,m);o.position.copy(a).add(b).multiplyScalar(.5);o.quaternion.setFromUnitVectors(new V(0,1,0),d.normalize());A.add(o);return o}
+// cartoon head
+const head=add(new THREE.SphereGeometry(1,64,48),M(0xd9a27e,.55),0,2.02,0,o=>o.scale.set(.235,.29,.25));
+const blk=M(0x0a0a0a,.4);
+[-1,1].forEach(s=>{
+add(new THREE.SphereGeometry(.05,20,16),white,s*.085,2.05,.213,o=>o.scale.set(1,1.2,.6));
+add(new THREE.SphereGeometry(.03,16,12),blk,s*.085,2.045,.238,o=>o.scale.set(1,1.1,.6));
+add(new THREE.SphereGeometry(.01,8,6),white,s*.085+.01,2.062,.256);
+add(new THREE.BoxGeometry(.095,.02,.02),blk,s*.09,2.125,.212,o=>o.rotation.z=-s*.14);
+add(new THREE.SphereGeometry(.03,12,10),M(0xe58f8f,.8),s*.14,1.95,.19,o=>{o.scale.set(1,.6,.4);o.material.transparent=true;o.material.opacity=.45});
+add(new THREE.BoxGeometry(.075,.018,.02),blk,s*.04,1.937,.236,o=>o.rotation.z=s*.18)});
+add(new THREE.SphereGeometry(.03,14,10),M(0xc98a68,.6),0,1.985,.25,o=>o.scale.set(1,.85,.9));
+add(new THREE.TorusGeometry(.045,.008,8,24,Math.PI),M(0x7a2e2e,.5),0,1.905,.226,o=>{o.rotation.z=Math.PI;o.scale.z=.5});
+const cap=new THREE.Mesh(new THREE.SphereGeometry(1,48,32,0,Math.PI*2,0,1.72),hairM);cap.scale.set(.245,.3,.26);cap.position.set(0,2.03,-.012);cap.rotation.x=-.42;A.add(cap);
+[-1,1].forEach(s=>add(new THREE.SphereGeometry(.05,12,10),skin,s*.232,2.0,0,o=>o.scale.z=.6));
+// neck, torso
+limb([0,1.62,0],[0,1.8,0],.075,.075,skin);
+const torso=add(new THREE.CylinderGeometry(.27,.22,.72,32),shirt,0,1.3,0,o=>o.scale.z=.62);
+add(new THREE.SphereGeometry(.28,28,16,0,Math.PI*2,0,Math.PI/2),shirt,0,1.64,0,o=>o.scale.set(1,.3,.62));
+add(new THREE.TorusGeometry(.085,.025,8,20),shirt,0,1.66,.02,o=>o.rotation.x=Math.PI/2);
+add(new THREE.SphereGeometry(.014,10,8),white,.1,1.5,.17);
+// arms in A-pose
+[-1,1].forEach(s=>{const sh=[s*.31,1.6,0],el=[s*.43,1.3,.02],wr=[s*.5,1.03,.1];
+add(new THREE.SphereGeometry(.085,16,12),shirt,...sh);limb(sh,el,.075,.065,shirt);add(new THREE.SphereGeometry(.065,14,10),shirt,...el);limb(el,wr,.065,.055,shirt);
+add(new THREE.SphereGeometry(.065,16,12),skin,s*.515,.97,.12,o=>o.scale.set(.8,1.2,.7))});
+add(new THREE.CylinderGeometry(.062,.062,.035,24),steel,.495,1.05,.11,o=>{o.rotation.z=Math.PI/2-.2});
+// legs, shoes
+[-1,1].forEach(s=>{limb([s*.11,1.0,0],[s*.13,.14,0],.125,.095,pants);
+add(new THREE.BoxGeometry(.17,.1,.34),white,s*.13,.07,.06,o=>o.geometry.translate(0,0,0));
+add(new THREE.BoxGeometry(.172,.05,.2),M(0x0a0a0a,.6),s*.13,.11,.0)});
+add(new THREE.CylinderGeometry(.24,.25,.1,32),pants,0,.98,0,o=>o.scale.z=.62);
+// floor disc
+const fl=new THREE.Mesh(new THREE.CircleGeometry(.9,48),new THREE.MeshBasicMaterial({color:0xe8c778,transparent:true,opacity:.18}));fl.rotation.x=-Math.PI/2;fl.position.y=.005;S.add(fl);
+A.position.y=-1.15;fl.position.y=-1.145;
+let ry=0,auto=true,vel=0,drag=false,lx=0;const st=document.getElementById('stage');
+function size(){const w=st.clientWidth,h=st.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix();C.position.set(0,.55,w/h<.8?7.2:6.2);C.lookAt(0,.2,0)}
+new ResizeObserver(size).observe(st);size();
+st.addEventListener('pointerdown',e=>{drag=true;lx=e.clientX});addEventListener('pointerup',()=>drag=false);
+st.addEventListener('pointermove',e=>{if(!drag)return;vel=(e.clientX-lx)*.01;ry+=vel;lx=e.clientX});
+document.getElementById('r').onclick=e=>{auto=!auto;e.target.textContent='Auto-rotate: '+(auto?'on':'off')};
+const cols=[0x0c0c0e,0x1f3a6b,0x6b1f1f,0xe8e8e8];let ci=0;document.getElementById('s').onclick=()=>{ci=(ci+1)%cols.length;shirt.color.setHex(cols[ci])};
+const clk=new THREE.Clock();(function loop(){const t=clk.getElapsedTime();if(!drag){if(auto)ry+=.006;else{ry+=vel;vel*=.94}}A.rotation.y=ry;head.rotation.z=Math.sin(t*.9)*.03;R.render(S,C);requestAnimationFrame(loop)})();</script></body></html>
